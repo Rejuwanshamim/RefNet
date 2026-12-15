@@ -1,0 +1,14 @@
+# Python 3.13, CPU only. Versions used for the reported analyses.
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+torch==2.15.0
+xgboost==3.4.1
+lightgbm==4.7.0
+catboost==1.2.10
+interpret==0.7.8
+pytorch-tabnet==4.1.0
+shap==0.54.1
+matplotlib==3.11.2
+pyreadr==0.5.9
