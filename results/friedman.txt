@@ -1,0 +1,17 @@
+Friedman over 75 dataset-fold blocks, 15 methods: chi2=250.72, p=2.04e-45
+Nemenyi CD (alpha=0.05) = 2.476
+  RefNet           mean rank 5.81
+  LightGBM         mean rank 6.05
+  EBM              mean rank 6.19
+  CatBoost         mean rank 6.33
+  ET               mean rank 6.69
+  RF               mean rank 6.71
+  RefNet-I         mean rank 6.79
+  XGBoost          mean rank 6.89
+  RefNet-A         mean rank 7.25
+  MLP              mean rank 8.75
+  LR               mean rank 9.13
+  SVM              mean rank 10.01
+  FT-Transformer   mean rank 10.17
+  TabNet           mean rank 10.61
+  kNN              mean rank 12.63
